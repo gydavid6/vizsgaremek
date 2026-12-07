@@ -1,0 +1,6 @@
+[
+  { "id": 1, "felhasznalo_id": 1, "kartya_nev": "Charizard VMAX", "jatek": "Pokemon", "tipus": "kinal", "ar": 45000, "allapot": "aktiv", "leiras": "Near Mint, magyar" },
+  { "id": 2, "felhasznalo_id": 2, "kartya_nev": "Black Lotus", "jatek": "Magic", "tipus": "keres", "ar": 800000, "allapot": "aktiv", "leiras": "Bármilyen állapotban" },
+  { "id": 3, "felhasznalo_id": 1, "kartya_nev": "Blue-Eyes White Dragon", "jatek": "Yu-Gi-Oh", "tipus": "kinal", "ar": 12000, "allapot": "aktiv", "leiras": "Lightly Played" },
+  { "id": 4, "felhasznalo_id": 3, "kartya_nev": "Pikachu V", "jatek": "Pokemon", "tipus": "keres", "ar": 8000, "allapot": "aktiv", "leiras": "NM" }
+]
