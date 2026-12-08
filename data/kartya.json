@@ -1,6 +1,0 @@
-[
-  { "id": 1, "nev": "Charizard VMAX", "jatek": "Pokemon", "kiadas": "Champions Path", "jelenlegi_ar": 42000, "rarity": "Secret Rare" },
-  { "id": 2, "nev": "Black Lotus", "jatek": "Magic", "kiadas": "Alpha", "jelenlegi_ar": 1200000, "rarity": "Rare" },
-  { "id": 3, "nev": "Blue-Eyes White Dragon", "jatek": "Yu-Gi-Oh", "kiadas": "LOB", "jelenlegi_ar": 15000, "rarity": "Ultra Rare" },
-  { "id": 4, "nev": "Pikachu V", "jatek": "Pokemon", "kiadas": "Vivid Voltage", "jelenlegi_ar": 7500, "rarity": "Rare" }
-]
